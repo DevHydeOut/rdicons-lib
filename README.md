@@ -13,23 +13,23 @@
 </p>
 
 <p align="center">
-  <img alt="icons" src="https://img.shields.io/badge/icons-1000-4f46e5">
-  <img alt="animated" src="https://img.shields.io/badge/animated-1000-4f46e5">
+  <img alt="icons" src="https://img.shields.io/badge/icons-1300-4f46e5">
+  <img alt="animated" src="https://img.shields.io/badge/animated-1300-4f46e5">
   <img alt="grid" src="https://img.shields.io/badge/grid-24%C3%9724-informational">
   <img alt="stroke" src="https://img.shields.io/badge/stroke-1.5px-informational">
   <img alt="license" src="https://img.shields.io/badge/license-MIT-brightgreen">
 </p>
 
-**rd** is a free line-icon library: **1000 icons** on a 24 × 24 grid, drawn with a 1.5 px stroke, round caps and joins, and one signature detail: shapes that hold something (a folder, a window, a card, a calendar) keep a small **open corner at the top right**. Every icon has a built-in animation.
+**rd** is a free line-icon library: **1300 icons** on a 24 × 24 grid, drawn with a 1.5 px stroke, round caps and joins, and one signature detail: shapes that hold something (a folder, a window, a card, a calendar) keep a small **open corner at the top right**. Every icon has a built-in animation.
 
 - **Free for everything.** MIT license, personal and commercial, no attribution needed.
 - **Adjustable by design.** A light default stroke, so you can make it bolder or thinner in CSS, Figma or code.
-- **Alive.** All 1000 icons animate: strokes draw in, lids lift, steam rises, eyes blink. Pure CSS, no JavaScript, reduced-motion aware.
-- **Light.** An average of 300 bytes per icon; the whole set is 35.4 KB gzipped.
+- **Alive.** All 1300 icons animate: strokes draw in, lids lift, steam rises, eyes blink. Pure CSS, no JavaScript, reduced-motion aware.
+- **Light.** An average of 309 bytes per icon; the whole set is 42.5 KB gzipped.
 
 <p align="center">
-  <img src="docs/overview-light.png#gh-light-mode-only" alt="All 1000 rd icons" width="100%">
-  <img src="docs/overview-dark.png#gh-dark-mode-only" alt="All 1000 rd icons" width="100%">
+  <img src="docs/overview-light.png#gh-light-mode-only" alt="All 1300 rd icons" width="100%">
+  <img src="docs/overview-dark.png#gh-dark-mode-only" alt="All 1300 rd icons" width="100%">
 </p>
 
 ## Animated preview
@@ -142,7 +142,7 @@ More on the site: [icon collections](https://rdicons.vimalbhatt.com/collections)
 
 ### 7. Figma plugin
 
-Search all 1000 icons (plus 18 other open libraries) inside Figma, change colour and stroke, and drop them on the canvas as editable vectors or components. The plugin is in review for the Figma Community.
+Search all 1300 icons (plus 18 other open libraries) inside Figma, change colour and stroke, and drop them on the canvas as editable vectors or components. The plugin is in review for the Figma Community.
 
 <p align="center"><img src="docs/figma-plugin.png" alt="The rdicons Figma plugin" width="100%"></p>
 
@@ -191,22 +191,22 @@ Full guide: [STYLE.md](STYLE.md).
 
 | | |
 | --- | --- |
-| Icons | **1000** |
-| Animated | **1000** |
-| Categories | 92 |
-| Average SVG | 300 bytes |
-| All SVGs | 292.9 KB (1000 files) |
-| `icons.json` | 287.3 KB (35.4 KB gzipped), Iconify format |
-| `animations.json` | 1078.1 KB (104.7 KB gzipped) |
+| Icons | **1300** |
+| Animated | **1300** |
+| Categories | 98 |
+| Average SVG | 309 bytes |
+| All SVGs | 391.7 KB (1300 files) |
+| `icons.json` | 385.4 KB (42.5 KB gzipped), Iconify format |
+| `animations.json` | 1366.0 KB (125.3 KB gzipped) |
 | Licence | MIT |
-| Last updated | 2026-11-16 |
+| Last updated | 2026-12-22 |
 
 ## What is in this repo
 
 | Path | What it is |
 | --- | --- |
-| [`svg/`](svg) | 1000 static icons |
-| [`svg-animated/`](svg-animated) | 1000 animated icons, one self-contained file each |
+| [`svg/`](svg) | 1300 static icons |
+| [`svg-animated/`](svg-animated) | 1300 animated icons, one self-contained file each |
 | `icons.json` | all icons in the [Iconify](https://iconify.design) format |
 | `animations.json` | the animated drawing and CSS of each icon |
 | [`docs/`](docs) | the images used on this page |
@@ -308,6 +308,12 @@ Full guide: [STYLE.md](STYLE.md).
 | Devices, dice and arrows | 30 | `pause-square`, `stop-square`, `chevrons-left-right`, `chevrons-right-left`, `corner-right-down`, … |
 | Marks, charts and kitchen | 28 | `bell-x`, `bell-check`, `octagon-check`, `octagon-plus`, `triangle-plus`, … |
 | Search, phone and off marks | 39 | `search-x`, `search-check`, `search-slash`, `search-code`, `phone-plus`, … |
+| Hearts, stars, locks and homes | 22 | `heart-plus`, `heart-minus`, `heart-x`, `heart-check`, `star-plus`, … |
+| Cards, gear and notes | 55 | `wallet-plus`, `wallet-minus`, `wallet-x`, `wallet-check`, `id-card-plus`, … |
+| Alert, question and arrow marks | 67 | `clock-1`, `clock-2`, `clock-3`, `clock-4`, `clock-5`, … |
+| Marks on devices and notes | 87 | `building-alert`, `building-question`, `building-arrow-up`, `building-arrow-down`, `hard-drive-alert`, … |
+| Pins, clouds and more marks | 44 | `map-pin-alert`, `map-pin-question`, `map-pin-arrow-up`, `map-pin-arrow-down`, `map-pin-heart`, … |
+| Home, kitchen and gear | 25 | `plate`, `cocktail`, `can`, `bed-single`, `lantern`, … |
 
 <details>
 <summary>Every icon name, by category</summary>
@@ -587,6 +593,24 @@ Full guide: [STYLE.md](STYLE.md).
 
 **Search, phone and off marks** (39)
 `search-x` `search-check` `search-slash` `search-code` `phone-plus` `phone-minus` `phone-x` `phone-check` `ticket-check` `ticket-x` `ticket-plus` `ticket-minus` `credit-card-plus` `credit-card-minus` `credit-card-x` `credit-card-check` `printer-check` `printer-x` `bluetooth-connected` `bluetooth-searching` `flag-triangle-right` `flag-triangle-left` `alarm-clock-check` `alarm-clock-plus` `alarm-clock-minus` `alarm-clock-x` `battery-plus` `milk-off` `wheat-off` `egg-off` `nut-off` `monitor-off` `tv-off` `smartphone-off` `laptop-off` `tablet-off` `diamond-percent` `hexagon-pause` `pentagon-pause`
+
+**Hearts, stars, locks and homes** (22)
+`heart-plus` `heart-minus` `heart-x` `heart-check` `star-plus` `star-minus` `star-x` `star-check` `lock-plus` `lock-minus` `lock-x` `lock-check` `home-plus` `home-minus` `home-x` `home-check` `battery-minus` `battery-x` `battery-check` `droplet-off` `leaf-off` `tag-check`
+
+**Cards, gear and notes** (55)
+`wallet-plus` `wallet-minus` `wallet-x` `wallet-check` `id-card-plus` `id-card-minus` `id-card-x` `id-card-check` `briefcase-plus` `briefcase-minus` `briefcase-x` `briefcase-check` `building-plus` `building-minus` `building-x` `building-check` `hard-drive-plus` `hard-drive-minus` `hard-drive-x` `hard-drive-check` `cpu-plus` `cpu-minus` `cpu-x` `cpu-check` `book-plus` `book-minus` `book-x` `book-check` `notebook-plus` `notebook-minus` `notebook-x` `notebook-check` `sticky-note-plus` `sticky-note-minus` `sticky-note-x` `sticky-note-check` `newspaper-plus` `newspaper-minus` `newspaper-x` `newspaper-check` `receipt-plus` `receipt-minus` `receipt-x` `camera-plus` `camera-minus` `camera-x` `camera-check` `image-x` `image-check` `video-x` `video-check` `monitor-plus` `monitor-minus` `printer-plus` `printer-minus`
+
+**Alert, question and arrow marks** (67)
+`clock-1` `clock-2` `clock-3` `clock-4` `clock-5` `clock-6` `clock-7` `clock-8` `clock-9` `clock-10` `clock-11` `cloud-download` `cloud-upload` `shield-question` `shield-arrow-up` `shield-arrow-down` `bookmark-alert` `bookmark-question` `bookmark-arrow-up` `bookmark-arrow-down` `folder-alert` `file-alert` `clipboard-alert` `clipboard-question` `clipboard-arrow-up` `clipboard-arrow-down` `calendar-alert` `message-square-alert` `message-square-question` `message-square-arrow-up` `message-square-arrow-down` `hexagon-alert` `hexagon-question` `hexagon-arrow-up` `hexagon-arrow-down` `diamond-alert` `diamond-question` `diamond-arrow-up` `diamond-arrow-down` `octagon-question` `octagon-arrow-up` `octagon-arrow-down` `pentagon-alert` `pentagon-question` `pentagon-arrow-up` `pentagon-arrow-down` `heart-alert` `heart-arrow-up` `heart-arrow-down` `lock-alert` `lock-arrow-up` `lock-arrow-down` `home-alert` `home-arrow-up` `home-arrow-down` `wallet-alert` `wallet-question` `wallet-arrow-up` `wallet-arrow-down` `id-card-alert` `id-card-question` `id-card-arrow-up` `id-card-arrow-down` `briefcase-alert` `briefcase-question` `briefcase-arrow-up` `briefcase-arrow-down`
+
+**Marks on devices and notes** (87)
+`building-alert` `building-question` `building-arrow-up` `building-arrow-down` `hard-drive-alert` `hard-drive-question` `hard-drive-arrow-up` `hard-drive-arrow-down` `book-alert` `book-question` `book-arrow-up` `book-arrow-down` `book-heart` `book-search` `notebook-alert` `notebook-question` `notebook-arrow-up` `notebook-arrow-down` `notebook-heart` `notebook-search` `sticky-note-alert` `sticky-note-question` `sticky-note-arrow-up` `sticky-note-arrow-down` `sticky-note-heart` `sticky-note-search` `newspaper-alert` `newspaper-question` `newspaper-arrow-up` `newspaper-arrow-down` `receipt-alert` `receipt-question` `receipt-arrow-up` `receipt-arrow-down` `camera-alert` `camera-question` `camera-arrow-up` `camera-arrow-down` `image-alert` `image-question` `image-arrow-up` `image-arrow-down` `video-alert` `video-question` `video-arrow-up` `video-arrow-down` `monitor-alert` `monitor-question` `monitor-arrow-up` `monitor-arrow-down` `monitor-heart` `monitor-search` `smartphone-alert` `smartphone-question` `smartphone-arrow-up` `smartphone-arrow-down` `smartphone-heart` `smartphone-search` `tablet-alert` `tablet-question` `tablet-arrow-up` `tablet-arrow-down` `tablet-heart` `tablet-search` `tv-alert` `tv-question` `tv-arrow-up` `tv-arrow-down` `tv-heart` `tv-search` `laptop-alert` `laptop-question` `laptop-arrow-up` `laptop-arrow-down` `laptop-heart` `laptop-search` `ticket-alert` `ticket-question` `ticket-arrow-up` `ticket-arrow-down` `clipboard-heart` `clipboard-search` `message-square-search` `bookmark-heart` `bookmark-search` `shield-heart` `shield-search`
+
+**Pins, clouds and more marks** (44)
+`map-pin-alert` `map-pin-question` `map-pin-arrow-up` `map-pin-arrow-down` `map-pin-heart` `map-pin-search` `cloud-question` `cloud-heart` `cloud-search` `battery-alert` `hexagon-heart` `hexagon-search` `diamond-heart` `diamond-search` `octagon-heart` `octagon-search` `pentagon-heart` `pentagon-search` `home-heart` `home-search` `lock-heart` `lock-search` `wallet-heart` `wallet-search` `id-card-heart` `id-card-search` `briefcase-heart` `briefcase-search` `building-heart` `building-search` `hard-drive-heart` `hard-drive-search` `camera-heart` `camera-search` `image-heart` `image-search` `video-heart` `video-search` `newspaper-heart` `newspaper-search` `receipt-heart` `receipt-search` `ticket-heart` `ticket-search`
+
+**Home, kitchen and gear** (25)
+`plate` `cocktail` `can` `bed-single` `lantern` `candle` `fire-extinguisher` `shovel` `kettlebell` `life-buoy` `vinyl` `oven` `radiator` `light-switch` `hat` `necklace` `bookshelf` `wardrobe` `desk` `faucet` `mirror` `handbag` `paper-bag` `toaster` `soccer-ball`
 
 </details>
 
